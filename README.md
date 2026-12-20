@@ -1,5 +1,9 @@
 # LabelLens
 
+> 🏆 **2nd Prize at Missionathon, a hackathon organized by MVSR College.**
+>
+> **Team Maximus Decimus Meridius:** Vidur Bandaru · Vishwak Boddukuri
+
 Point your phone at a packaged-food label. LabelLens reads it, checks it against every family member's allergies, diets and health limits, and shows **the exact words on the packet** behind every flag. When it can't read something, it says so instead of guessing.
 
 Every result is one of four states: **Conflict**, **Check this**, **Not listed** or **Unknown** (not detected / can't determine). LabelLens never says "safe" or "healthy".
